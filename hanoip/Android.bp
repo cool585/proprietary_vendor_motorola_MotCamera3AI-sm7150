@@ -1,0 +1,14 @@
+android_app_import {
+	name: "MotCamera3AI-hanoip",
+	owner: "motorola",
+	apk: "proprietary/product/app/MotCamera3AI-hanoip/MotCamera3AI-hanoip.apk",
+	preprocessed: true,
+	presigned: true,
+	dex_preopt: {
+		enabled: false,
+	},
+	required: [
+		"com.motorola.camera3.content.ai",
+	],
+	product_specific: true,
+}
