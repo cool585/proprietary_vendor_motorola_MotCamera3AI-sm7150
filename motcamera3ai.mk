@@ -22,9 +22,9 @@ PRODUCT_SOONG_NAMESPACES += \
 $(call inherit-product, vendor/motorola/MotCameraAI-common/common.mk)
 
 # Moto Camera 3 AI for sm7150
-# Devices: hanoip.
+# Devices: hanoi, hanoip.
 
 # Version: 2.0.36
-ifneq (,$(filter %hanoip, $(TARGET_MOTCAMERA4)))
+ifneq (,$(filter %hanoi %hanoip, $(TARGET_MOTCAMERA4)))
 $(call inherit-product, vendor/motorola/MotCamera3AI-sm7150/hanoip/hanoip.mk)
 endif
