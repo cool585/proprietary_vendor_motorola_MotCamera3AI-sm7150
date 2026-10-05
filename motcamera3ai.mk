@@ -5,7 +5,7 @@
 
 # SOONG NAMESPACES
 PRODUCT_SOONG_NAMESPACES += \
-    vendor/motorola/MotCameraAI/MotCamera3AI-sm7150
+    vendor/motorola/MotCamera3AI-sm7150
 
 # Moto Camera AI Common
 $(call inherit-product, vendor/motorola/MotCameraAI-common/common.mk)
