@@ -14,6 +14,6 @@ $(call inherit-product, vendor/motorola/MotCameraAI-common/common.mk)
 # Devices: hanoi, hanoip.
 
 # Version: 2.0.36
-ifneq (,$(filter %hanoi %hanoip, $(TARGET_MOTCAMERA4)))
+ifneq (,$(filter %hanoi %hanoip %liber, $(TARGET_MOTCAMERA4)))
 $(call inherit-product, vendor/motorola/MotCamera3AI-sm7150/hanoip/hanoip.mk)
 endif
