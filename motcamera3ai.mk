@@ -7,9 +7,6 @@
 PRODUCT_SOONG_NAMESPACES += \
     vendor/motorola/MotCamera3AI-sm7150
 
-# Moto Camera AI Common
-$(call inherit-product, vendor/motorola/MotCameraAI-common/common.mk)
-
 # Moto Camera 3 AI for sm7150
 # Devices: hanoi, hanoip.
 

@@ -4,7 +4,13 @@
 //
 
 soong_namespace {
-	imports: [
-		"vendor/motorola/MotCameraAI-common",
-	],
+}
+
+prebuilt_etc {
+	name: "com.motorola.camera3.content.ai",
+	owner: "motorola",
+	sub_dir: "permissions",
+	src: "proprietary/product/etc/permissions/com.motorola.camera3.content.ai.xml",
+	filename_from_src: true,
+	product_specific: true,
 }
